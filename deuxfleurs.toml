@@ -263,6 +263,10 @@ from = "/agenda/2024/le-grand-boucan/2024-06-26-exposition-de-lorchestre-demos-m
 to = "/agenda/2024/le-grand-boucan/exposition-de-lorchestre-demos-marseille/"
 
 [[redirects]]
+from = "/agenda/2026/oreille-concrete/ouverture-de-la-saison-4-1/index.html"
+to = "/agenda/2026/oreille-concrete/plan-b-numero-3/"
+
+[[redirects]]
 from = "/agenda/2025/carlissimo/cantate-pour-un-coeur-bleu-conte-musical/index.html"
 to = "/agenda/2025/carlissimo-printemps/cantate-pour-un-coeur-bleu-conte-musical/"
 
