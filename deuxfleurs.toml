@@ -355,6 +355,10 @@ from = "/equipe/categories/agentes-administratif-cpmb/responsable-communication/
 to = "/equipe/categories/agentes-administratif-cpmb/service-communication-1/responsable-communication/"
 
 [[redirects]]
+from = "/agenda/2026/oreille-concrete/octophonies-1/index.html"
+to = "/agenda/2026/oreille-concrete/re-composer-lexistant/"
+
+[[redirects]]
 from = "/agenda/2024/carlissimo/le-rossignol-de-lempereur/index.html"
 to = "/agenda/2024/carlissimo-hiver/le-rossignol-de-lempereur/"
 
