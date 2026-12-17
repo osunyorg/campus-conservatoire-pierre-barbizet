@@ -539,6 +539,10 @@ from = "/projets/offre-de-formation/choeur-lyrique-adulte/index.html"
 to = "/projets/offre-de-formation/chant-lyrique/choeur-lyrique-adulte/"
 
 [[redirects]]
+from = "/agenda/2027/la-nuit-du-conservatoire/dansez-mesdames-dansez-messieurs-1/index.html"
+to = "/agenda/2027/la-nuit-du-conservatoire/the-english-dancing-master/"
+
+[[redirects]]
 from = "/agenda/2025/la-nuit-du-conservatoire-pierre-barbizet-de-marseille/2025-01-31-nocturne/index.html"
 to = "/agenda/2025/la-nuit-du-conservatoire-pierre-barbizet-de-marseille/nocturne/"
 
