@@ -184,7 +184,7 @@ to = "/agenda/2025/la-nuit-du-conservatoire-pierre-barbizet-de-marseille/big-ban
 
 [[redirects]]
 from = "/agenda/expositions/index.html"
-to = "/agenda/par-type-d-evenement/expositions/"
+to = "/agenda/par-type-d-evenement/exposition/"
 
 [[redirects]]
 from = "/agenda/2025/carlissimo/2025-06-16-cantate-pour-un-coeur-bleu-conte-musical/index.html"
@@ -501,6 +501,10 @@ to = "/agenda/2024/carlissimo-hiver/"
 [[redirects]]
 from = "/agenda/2024/le-grand-boucan/2024-06-24-miscellanees/index.html"
 to = "/agenda/2024/le-grand-boucan/miscellanees/"
+
+[[redirects]]
+from = "/agenda/par-type-d-evenement/expositions/index.html"
+to = "/agenda/par-type-d-evenement/exposition/"
 
 [[redirects]]
 from = "/equipe/categories/agentes-ifamm/professeures-ifamm/index.html"
